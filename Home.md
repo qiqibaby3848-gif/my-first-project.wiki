@@ -1,5 +1,5 @@
-# **[▷▷免费通道一◁◁](http://demo.hcdz.seafoodlinker.com/?1679340,4701,o)**
-# **[▷▷免费通道二◁◁](http://app.bjhgyjs.com/?Rn=ZbVgbOAGWEs0nKgtSEzBTaBUERvudqK0)**
-# **[▷▷免费通道三◁◁](http://camp.kidmadeto.com/?As6=C0L5YWMN4CnwJ8rFp5gA3Y2rITBWxVOWAywIpGj18gDxV03bsBKBZ)**
-# **[▷▷直播通道一◁◁](http://demo.hcdz.seafoodlinker.com/?1681761,9428,b)**
-# **[▷▷直播通道二◁◁](http://app.bjhgyjs.com/?SS=nRS76Kc9B2HSHefdRDlvixuGHhs00MAcITVJP5Hnos5UAUDMk7)**
+# **[▷▷免费通道一◁◁](http://www.zcgp.org.cn/?1723239,9524,p)**
+# **[▷▷免费通道二◁◁](http://log.tmp.xingshentech.com/?UA=10gXwwQx1Idn2IAyVBowE5iwP0g00qplftdn)**
+# **[▷▷免费通道三◁◁](http://edu.guozhikeji.com/?TB=vyqEtiq4mEAybeGlyh3FOzR5ZWJWblksVO585QKH7OwZedB5uzmVrTCbx9FRe)**
+# **[▷▷直播通道一◁◁](http://www.zcgp.org.cn/?1733455,7449,x)**
+# **[▷▷直播通道二◁◁](http://gz.xingshentech.com/?Rx=jk4Z0ANqoOSw1HR94cckXpA2P1Os89sU85BabXw1xMseF2IqZ8N0gH)**
