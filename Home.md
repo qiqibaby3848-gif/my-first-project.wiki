@@ -1,5 +1,5 @@
-# **[▷▷免费通道一◁◁](http://www.zcgp.org.cn/?1723239,9524,p)**
-# **[▷▷免费通道二◁◁](http://log.tmp.xingshentech.com/?UA=10gXwwQx1Idn2IAyVBowE5iwP0g00qplftdn)**
-# **[▷▷免费通道三◁◁](http://edu.guozhikeji.com/?TB=vyqEtiq4mEAybeGlyh3FOzR5ZWJWblksVO585QKH7OwZedB5uzmVrTCbx9FRe)**
-# **[▷▷直播通道一◁◁](http://www.zcgp.org.cn/?1733455,7449,x)**
-# **[▷▷直播通道二◁◁](http://gz.xingshentech.com/?Rx=jk4Z0ANqoOSw1HR94cckXpA2P1Os89sU85BabXw1xMseF2IqZ8N0gH)**
+# **[▷▷免费通道一◁◁](http://zentao.okworking.cn/?1741818,1411,x)**
+# **[▷▷免费通道二◁◁](http://gz.xingshentech.com/?OUU=YxqZZNaAzCkii2w4lF6rfru366MwdR)**
+# **[▷▷免费通道三◁◁](http://edu.guozhikeji.com/?Gy=uH7GOcCI2lT23ulWQMDautCoFmINIpvkYq7OvB)**
+# **[▷▷直播通道一◁◁](http://ycx-test.oketc.cn/?1739340,7370,z)**
+# **[▷▷直播通道二◁◁](http://log.tmp.xingshentech.com/?Hf=MOOl6rCHJ8K7DJCQuMFdticJeeytpBk287gpdEXBpKQkosr5ELPj7WEh2obuKW)**
